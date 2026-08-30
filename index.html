@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chilloutax Hub | Restaurant & Cafe</title>
+
+    <meta name="description"
+          content="Chilloutax Hub - Burgers, coffee, chill vibes and great times.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header class="header">
+
+    <a href="https://munora-eg.github.io/Chillax-hub-menu" class="menu-btn">
+        <span class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </span>
+
+        <span>Navigate to Menu</span>
+    </a>
+
+
+    <a href="index.html" class="logo">
+        <img src="logo.png" alt="Chilloutax Hub">
+    </a>
+
+
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<main>
+
+<section class="hero">
+
+    <div class="hero-bg"></div>
+
+    <div class="hero-content">
+
+        <p class="small-title">
+            WELCOME TO CHILLOUTAX HUB
+        </p>
+
+        <h1>
+            CHILL OUT.
+            <span>EAT UP.</span>
+        </h1>
+
+        <p class="hero-description">
+            Premium burgers, chill vibes,
+            <br>
+            and good times — all in one hub.
+            <br>
+            Welcome to
+            <strong>Chilloutax Hub.</strong>
+        </p>
+
+
+        <a href="https://munora-eg.github.io/Chillax-hub-menu" class="hero-menu-btn">
+
+            EXPLORE OUR MENU
+
+            <span>→</span>
+
+        </a>
+
+
+        <div class="hero-badge">
+            GOOD FOOD. GREAT MOOD.
+        </div>
+
+    </div>
+
+
+
+</section>
+
+
+<!-- ================= DIVIDER ================= -->
+
+<div class="gold-divider"></div>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about">
+
+    <div class="about-bg"></div>
+
+    <div class="about-text">
+
+        <div class="script-title">
+            Chill<br>
+            Vibes
+        </div>
+
+        <h2>
+            MORE THAN
+            <span>JUST A MEAL</span>
+        </h2>
+
+        <p>
+            At Chilloutax Hub, we serve more than
+            just burgers. It's a place to relax,
+            hang out, and enjoy every bite with your
+            favorite people.
+        </p>
+
+        <p>
+            Fresh ingredients, bold flavors,
+            and a chill atmosphere — that's our promise.
+        </p>
+
+
+
+    </div>
+
+
+    <div class="about-images">
+
+        <div class="about-card card-one">
+            <img src="image1.jpeg"
+                 alt="Chilloutax Hub Interior">
+        </div>
+
+        <div class="about-card card-two">
+            <img src="image2.jpeg"
+                 alt="Chilloutax Hub">
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOD ================= -->
+
+<section class="menu-section">
+
+    <div class="menu-bg"></div>
+
+    <div class="section-heading">
+
+        <span class="heading-decoration">
+            ✦
+        </span>
+
+        <h2>
+            A TASTE OF OUR HUB
+        </h2>
+
+        <span class="heading-decoration">
+            ✦
+        </span>
+
+    </div>
+
+
+    <p class="section-subtitle">
+        Good food. Great mood. Your new favorite spot.
+    </p>
+
+
+    <div class="food-slider">
+
+        <button class="slider-arrow left"
+                onclick="previousSlide()">
+            &#10094;
+        </button>
+
+
+        <div class="food-track" id="foodTrack">
+
+            <div class="food-card">
+
+                <img src="image3.jpeg"
+                     alt="Burger">
+
+                <div class="food-overlay">
+                    <h3>BURGERS</h3>
+                </div>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <img src="image4.jpeg"
+                     alt="Signature Bites">
+
+                <div class="food-overlay">
+                    <h3>SIGNATURE BITES</h3>
+                </div>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <img src="image5.jpeg"
+                     alt="Loaded Fries">
+
+                <div class="food-overlay">
+                    <h3>LOADED FRIES</h3>
+                </div>
+
+            </div>
+
+
+            <div class="food-card">
+
+                <img src="image6.jpeg"
+                     alt="Hub Specials">
+
+                <div class="food-overlay">
+                    <h3>HUB SPECIALS</h3>
+                </div>
+
+            </div>
+
+
+        </div>
+
+
+        <button class="slider-arrow right"
+                onclick="nextSlide()">
+            &#10095;
+        </button>
+
+    </div>
+
+
+    <a href="menu.html" class="view-menu-btn">
+
+        VIEW FULL MENU
+
+        <span>→</span>
+
+    </a>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact">
+
+    <div class="contact-item">
+
+        <div class="contact-icon">
+            <i class="fa-solid fa-phone"></i>
+        </div>
+
+        <h3>CALL US</h3>
+
+        <a href="tel:" id="phone">010 38 64 55 55</a>
+
+    </div>
+
+
+    <div class="contact-item">
+
+        <div class="contact-icon">
+            <i class="fa-solid fa-location-dot"></i>
+        </div>
+
+        <h3>FIND US</h3>
+
+        <a href="https://maps.app.goo.gl/6LgeZmfeeHRtu1Ww6" id="location">Zamalek SC</a>
+
+    </div>
+
+
+    <div class="contact-item">
+
+        <div class="contact-icon">
+            <i class="fa-brands fa-instagram"></i>
+        </div>
+
+        <h3>FOLLOW US</h3>
+
+        <a href="https://www.instagram.com/chillaxhub.eg/" id="instagram">chillax</a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-bg"></div>
+
+    <div class="footer-logo">
+
+        <img src="logo.png"
+             alt="Chilloutax Hub">
+
+    </div>
+
+
+    <div class="footer-center">
+
+        <p>
+            GOOD FOOD.
+            <span>GREAT MOOD.</span>
+        </p>
+
+        <a href="https://munora-eg.github.io/Chillax-hub-menu">
+            VIEW MENU →
+        </a>
+
+    </div>
+
+
+    <div class="footer-decoration">
+        🍔
+    </div>
+
+</footer>
+
+
+<div class="copyright">
+
+    © <span id="year"></span>
+    Chilloutax Hub.
+    All Rights Reserved.
+
+</div>
+
+</main>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>

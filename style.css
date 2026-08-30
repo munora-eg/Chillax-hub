@@ -1,0 +1,1811 @@
+/* =========================================================
+   CHILLOUTAX HUB
+========================================================= */
+
+:root {
+
+    --black: #080604;
+    --dark: #100b06;
+    --brown: #1b1008;
+
+    --gold: #ffb000;
+    --gold-light: #ffc52c;
+    --orange: #e98b00;
+
+    --cream: #fff3d6;
+    --text: #d7cfc3;
+
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+body {
+
+    background: var(--black);
+
+    color: var(--cream);
+
+    font-family: 'Montserrat', sans-serif;
+
+    overflow-x: hidden;
+
+}
+
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.header {
+
+    position: absolute;
+
+    top: 0;
+    left: 0;
+
+    width: 100%;
+
+    height: 105px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 18px 4vw;
+
+    z-index: 100;
+
+}
+
+
+.logo {
+
+    position: absolute;
+
+    left: 50%;
+    top: 10px;
+
+    transform: translateX(-50%);
+
+}
+
+
+.logo img {
+
+    width: 195px;
+
+    display: block;
+
+    filter:
+        drop-shadow(
+            0 10px 20px
+            rgba(255,166,0,.35)
+        );
+
+}
+
+
+.menu-btn {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 12px 20px;
+
+    border: 1px solid var(--gold);
+
+    border-radius: 40px;
+
+    background: rgba(0,0,0,.45);
+
+    color: var(--gold-light);
+
+    font-size: 13px;
+
+    transition: .3s;
+
+}
+
+
+.menu-btn:hover {
+
+    background: var(--gold);
+
+    color: #000;
+
+}
+
+
+.hamburger {
+
+    width: 17px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 4px;
+
+}
+
+
+.hamburger span {
+
+    width: 100%;
+
+    height: 2px;
+
+    background: currentColor;
+
+}
+
+
+.menu-link {
+
+    margin-left: auto;
+
+    color: var(--gold);
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 27px;
+
+    letter-spacing: 2px;
+
+    border-bottom: 2px solid transparent;
+
+    transition: .3s;
+
+}
+
+
+.menu-link:hover {
+
+    color: white;
+
+    border-bottom-color: var(--gold);
+
+}
+
+
+/* =========================================================
+   HERO
+========================================================= */
+
+.hero {
+
+    min-height: 760px;
+
+    height: 100vh;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    overflow: hidden;
+
+    padding: 120px 6vw 50px;
+
+}
+
+
+.hero-bg {
+
+    position: absolute;
+
+    inset: 0;
+
+    background-image:
+
+        linear-gradient(
+            90deg,
+            rgba(8,6,4,.98) 0%,
+            rgba(8,6,4,.88) 35%,
+            rgba(8,6,4,.45) 70%,
+            rgba(8,6,4,.65) 100%
+        ),
+
+        url("background1.jfif");
+
+    background-size: cover;
+
+    background-position: center;
+
+    z-index: 0;
+
+}
+
+
+.hero-bg::after {
+
+    content: "";
+
+    position: absolute;
+
+    inset: 0;
+
+    background:
+        radial-gradient(
+            circle at 70% 45%,
+            rgba(213,121,0,.28),
+            transparent 40%
+        );
+
+}
+
+
+.hero-content {
+
+    width: 47%;
+
+    position: relative;
+
+    z-index: 5;
+
+}
+
+
+.small-title {
+
+    color: var(--gold);
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 20px;
+
+}
+
+
+.hero h1 {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: clamp(80px, 9vw, 145px);
+
+    line-height: .82;
+
+    letter-spacing: 2px;
+
+}
+
+
+.hero h1 span {
+
+    display: block;
+
+    color: var(--gold);
+
+}
+
+
+.hero-description {
+
+    margin-top: 30px;
+
+    color: #ddd2c5;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+}
+
+
+.hero-description strong {
+
+    color: var(--gold);
+
+}
+
+
+.hero-menu-btn {
+
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    margin-top: 28px;
+
+    padding: 16px 25px;
+
+    background: var(--gold);
+
+    color: #080604;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    border-radius: 5px;
+
+    transition: .3s;
+
+}
+
+
+.hero-menu-btn span {
+
+    font-size: 21px;
+
+}
+
+
+.hero-menu-btn:hover {
+
+    background: white;
+
+    transform: translateY(-3px);
+
+}
+
+
+.hero-badge {
+
+    margin-top: 23px;
+
+    width: fit-content;
+
+    padding: 13px 35px;
+
+    background: var(--gold);
+
+    color: #080604;
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 21px;
+
+    transform: rotate(-2deg);
+
+    clip-path: polygon(
+        2% 15%,
+        97% 4%,
+        100% 85%,
+        3% 96%
+    );
+
+}
+
+
+.hero-image {
+
+    position: absolute;
+
+    width: 58%;
+
+    right: -3%;
+
+    bottom: 0;
+
+    z-index: 3;
+
+}
+
+
+.hero-image img {
+
+    width: 100%;
+
+    max-height: 650px;
+
+    object-fit: contain;
+
+    display: block;
+
+    filter:
+        drop-shadow(
+            0 30px 50px
+            rgba(0,0,0,.95)
+        );
+
+}
+
+
+/* =========================================================
+   DIVIDER
+========================================================= */
+
+.gold-divider {
+
+    height: 18px;
+
+    background:
+
+        linear-gradient(
+            175deg,
+            transparent 25%,
+            var(--gold) 30%,
+            var(--orange) 60%,
+            transparent 65%
+        );
+
+}
+
+
+/* =========================================================
+   ABOUT
+========================================================= */
+
+.about {
+
+    min-height: 650px;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 70px;
+
+    padding: 100px 8vw;
+
+    overflow: hidden;
+
+}
+
+
+.about-bg {
+
+    position: absolute;
+
+    inset: 0;
+
+    background-image:
+
+        linear-gradient(
+            rgba(8,6,4,.30),
+            rgba(8,6,4,.55)
+        ),
+
+        url("background2.jfif");
+
+    background-size: cover;
+
+    background-position: center;
+
+    z-index: 0;
+
+}
+
+
+.about-text,
+.about-images {
+
+    position: relative;
+
+    z-index: 2;
+
+}
+
+
+.about-text {
+
+    width: 43%;
+
+}
+
+
+.script-title {
+
+    color: var(--gold);
+
+    font-family: cursive;
+
+    font-size: 34px;
+
+    font-style: italic;
+
+    line-height: .8;
+
+    margin-bottom: 18px;
+
+}
+
+
+.about h2 {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 70px;
+
+    line-height: .85;
+
+}
+
+
+.about h2 span {
+
+    display: block;
+
+    color: var(--gold);
+
+}
+
+
+.about p {
+
+    margin-top: 24px;
+
+    max-width: 500px;
+
+    color: #aaa197;
+
+    font-size: 14px;
+
+    line-height: 1.8;
+
+}
+
+
+.outline-btn {
+
+    display: inline-block;
+
+    margin-top: 30px;
+
+    padding: 13px 27px;
+
+    border: 1px solid var(--gold);
+
+    border-radius: 30px;
+
+    color: var(--gold);
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    transition: .3s;
+
+}
+
+
+.outline-btn:hover {
+
+    background: var(--gold);
+
+    color: black;
+
+}
+
+
+/* =========================================================
+   ABOUT IMAGES
+========================================================= */
+
+.about-images {
+
+    width: 55%;
+
+    height: 440px;
+
+    position: relative;
+
+}
+
+
+.about-card {
+
+    position: absolute;
+
+    overflow: hidden;
+
+    border: 2px solid var(--gold);
+
+    box-shadow:
+        0 20px 50px
+        rgba(0,0,0,.7);
+
+}
+
+
+.about-card img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: .5s;
+
+}
+
+
+.about-card:hover img {
+
+    transform: scale(1.08);
+
+}
+
+
+.card-one {
+
+    width: 68%;
+
+    height: 300px;
+
+    top: 0;
+
+    right: 0;
+
+}
+
+
+.card-two {
+
+    width: 68%;
+
+    height: 275px;
+
+    left: 0;
+
+    bottom: 0;
+
+}
+
+
+/* =========================================================
+   FOOD SECTION
+========================================================= */
+
+.menu-section {
+
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 70px 4vw 80px;
+
+    color: #100b06;
+
+    background: var(--gold);
+
+}
+
+
+.menu-bg {
+
+    position: absolute;
+
+    inset: 0;
+
+    background-image:
+
+        linear-gradient(
+            rgba(255,176,0,.88),
+            rgba(255,176,0,.94)
+        ),
+
+        url("background2.jfif");
+
+    background-size: cover;
+
+    background-position: center;
+
+    z-index: 0;
+
+}
+
+
+.menu-section > *:not(.menu-bg) {
+
+    position: relative;
+
+    z-index: 2;
+
+}
+
+
+.section-heading {
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    gap: 25px;
+
+}
+
+
+.section-heading h2 {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 58px;
+
+    letter-spacing: 2px;
+
+    text-align: center;
+
+}
+
+
+.heading-decoration {
+
+    font-size: 28px;
+
+}
+
+
+.section-subtitle {
+
+    text-align: center;
+
+    margin: 10px auto 35px;
+
+    font-size: 13px;
+
+}
+
+
+/* =========================================================
+   FOOD SLIDER
+========================================================= */
+
+.food-slider {
+
+    max-width: 1250px;
+
+    margin: auto;
+
+    position: relative;
+
+}
+
+
+.food-track {
+
+    display: flex;
+
+    gap: 12px;
+
+    overflow-x: auto;
+
+    scrollbar-width: none;
+
+    scroll-behavior: smooth;
+
+}
+
+
+.food-track::-webkit-scrollbar {
+
+    display: none;
+
+}
+
+
+.food-card {
+
+    min-width: calc(20% - 10px);
+
+    height: 220px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    border-radius: 15px;
+
+    background: #21170e;
+
+}
+
+
+.food-card img {
+
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: .5s;
+
+}
+
+
+.food-card:hover img {
+
+    transform: scale(1.08);
+
+}
+
+
+.food-overlay {
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: 0;
+
+    width: 100%;
+
+    padding: 40px 15px 15px;
+
+    background:
+        linear-gradient(
+            transparent,
+            rgba(0,0,0,.9)
+        );
+
+    color: white;
+
+}
+
+
+.food-overlay h3 {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 22px;
+
+}
+
+
+.slider-arrow {
+
+    position: absolute;
+
+    top: 50%;
+
+    transform: translateY(-50%);
+
+    z-index: 5;
+
+    width: 40px;
+
+    height: 40px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #0b0805;
+
+    color: var(--gold);
+
+    cursor: pointer;
+
+}
+
+
+.slider-arrow.left {
+
+    left: -20px;
+
+}
+
+
+.slider-arrow.right {
+
+    right: -20px;
+
+}
+
+
+.view-menu-btn {
+
+    display: flex;
+
+    width: fit-content;
+
+    align-items: center;
+
+    gap: 15px;
+
+    margin: 40px auto 0;
+
+    padding: 14px 30px;
+
+    border-radius: 30px;
+
+    background: #0b0805;
+
+    color: var(--gold);
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    transition: .3s;
+
+}
+
+
+.view-menu-btn:hover {
+
+    background: white;
+
+    color: #0b0805;
+
+}
+
+
+/* =========================================================
+   CONTACT
+========================================================= */
+
+.contact {
+
+    display: grid;
+
+    grid-template-columns: repeat(3,1fr);
+
+    background: #0b0805;
+
+    padding: 55px 8vw;
+
+}
+
+
+.contact-item {
+
+    text-align: center;
+
+    padding: 10px 40px;
+
+    border-right: 1px solid rgba(255,176,0,.4);
+
+}
+
+
+.contact-item:last-child {
+
+    border-right: none;
+
+}
+
+
+.contact-icon {
+
+    color: var(--gold);
+
+    font-size: 25px;
+
+    margin-bottom: 8px;
+
+}
+
+
+.contact-item h3 {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 27px;
+
+}
+
+
+.contact-item a {
+
+    display: block;
+
+    width: 80%;
+
+    min-height: 30px;
+
+    margin: 15px auto 0;
+
+    padding: 7px;
+
+    border: 1px solid var(--gold);
+
+    border-radius: 30px;
+
+    color: var(--gold);
+
+}
+
+
+/* =========================================================
+   FOOTER
+========================================================= */
+
+.footer {
+
+    min-height: 200px;
+
+    position: relative;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 40px 7vw;
+
+    overflow: hidden;
+
+}
+
+
+.footer-bg {
+
+    position: absolute;
+
+    inset: 0;
+
+    background-image:
+
+        linear-gradient(
+            rgba(5,4,3,.50),
+            rgba(5,4,3,.75)
+        ),
+
+        url("background3.jpeg");
+
+    background-size: cover;
+
+    background-position: center;
+
+    z-index: 0;
+
+}
+
+
+.footer > *:not(.footer-bg) {
+
+    position: relative;
+
+    z-index: 2;
+
+}
+
+
+.footer-logo img {
+
+    width: 150px;
+
+}
+
+
+.footer-center {
+
+    text-align: center;
+
+}
+
+
+.footer-center p {
+
+    font-family: 'Bebas Neue', sans-serif;
+
+    font-size: 26px;
+
+    letter-spacing: 2px;
+
+}
+
+
+.footer-center p span {
+
+    color: var(--gold);
+
+}
+
+
+.footer-center a {
+
+    display: inline-block;
+
+    margin-top: 15px;
+
+    color: var(--gold);
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+}
+
+
+.footer-decoration {
+
+    font-size: 60px;
+
+}
+
+
+.copyright {
+
+    padding: 17px;
+
+    background: #030202;
+
+    color: #6e665e;
+
+    text-align: center;
+
+    font-size: 10px;
+
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1000px) {
+
+    .hero {
+
+        min-height: 850px;
+
+        height: auto;
+
+    }
+
+
+    .hero-content {
+
+        width: 100%;
+
+        text-align: center;
+
+    }
+
+
+    .hero-menu-btn,
+    .hero-badge {
+
+        margin-left: auto;
+        margin-right: auto;
+
+    }
+
+
+    .hero-image {
+
+        width: 80%;
+
+        right: 10%;
+
+        bottom: 0;
+
+        opacity: .5;
+
+    }
+
+
+    .about {
+
+        flex-direction: column;
+
+    }
+
+
+    .about-text {
+
+        width: 100%;
+
+        text-align: center;
+
+    }
+
+
+    .about p {
+
+        margin-left: auto;
+        margin-right: auto;
+
+    }
+
+
+    .about-images {
+
+        width: 100%;
+
+    }
+
+
+    .food-card {
+
+        min-width: 32%;
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    /* HEADER */
+
+    .header {
+
+        height: 92px;
+
+        padding: 13px 15px;
+
+        align-items: flex-start;
+
+    }
+
+
+    .logo {
+
+        top: 7px;
+
+    }
+
+
+    /* BIG MOBILE LOGO */
+
+    .logo img {
+
+        width: 185px;
+
+        max-width: 48vw;
+
+    }
+
+
+    .menu-btn {
+
+        padding: 9px 11px;
+
+        gap: 7px;
+
+        margin-top: 5px;
+
+        font-size: 8px;
+
+    }
+
+
+    .hamburger {
+
+        width: 14px;
+
+        gap: 3px;
+
+    }
+
+
+    .hamburger span {
+
+        height: 1.5px;
+
+    }
+
+
+    .menu-link {
+
+        margin-top: 7px;
+
+        font-size: 21px;
+
+    }
+
+
+    /* HERO */
+
+    .hero {
+
+        min-height: 790px;
+
+        height: auto;
+
+        display: block;
+
+        padding:
+
+            145px
+            20px
+            25px;
+
+    }
+
+
+    .hero-bg {
+
+        background-position: 62% center;
+
+        background-image:
+
+            linear-gradient(
+                180deg,
+                rgba(8,6,4,.97) 0%,
+                rgba(8,6,4,.90) 35%,
+                rgba(8,6,4,.55) 65%,
+                rgba(8,6,4,.85) 100%
+            ),
+
+            url("background1.jfif");
+
+    }
+
+
+    .hero-content {
+
+        width: 100%;
+
+        text-align: center;
+
+    }
+
+
+    .small-title {
+
+        font-size: 8px;
+
+        letter-spacing: 2.5px;
+
+        margin-bottom: 18px;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 76px;
+
+        line-height: .84;
+
+    }
+
+
+    .hero-description {
+
+        margin-top: 25px;
+
+        font-size: 12px;
+
+        line-height: 1.75;
+
+    }
+
+
+    .hero-menu-btn {
+
+        margin-top: 25px;
+
+        padding: 14px 20px;
+
+        font-size: 10px;
+
+    }
+
+
+    .hero-badge {
+
+        margin-top: 20px;
+
+        padding: 11px 27px;
+
+        font-size: 17px;
+
+    }
+
+
+    /* BIG BURGER */
+
+    .hero-image {
+
+        width: 125%;
+
+        right: -12%;
+
+        bottom: -5px;
+
+        opacity: .55;
+
+    }
+
+
+    .hero-image img {
+
+        max-height: 420px;
+
+    }
+
+
+    .gold-divider {
+
+        height: 12px;
+
+    }
+
+
+    /* ABOUT */
+
+    .about {
+
+        min-height: 750px;
+
+        padding: 65px 20px;
+
+        gap: 45px;
+
+    }
+
+
+    .about-bg {
+
+        background-position: center;
+
+    }
+
+
+    .about-text {
+
+        width: 100%;
+
+    }
+
+
+    .script-title {
+
+        font-size: 29px;
+
+    }
+
+
+    .about h2 {
+
+        font-size: 54px;
+
+    }
+
+
+    .about p {
+
+        font-size: 12px;
+
+        line-height: 1.8;
+
+    }
+
+
+    .outline-btn {
+
+        font-size: 10px;
+
+        padding: 12px 22px;
+
+    }
+
+
+    .about-images {
+
+        width: 100%;
+
+        height: 350px;
+
+    }
+
+
+    .card-one {
+
+        width: 80%;
+
+        height: 225px;
+
+        right: 0;
+
+    }
+
+
+    .card-two {
+
+        width: 80%;
+
+        height: 205px;
+
+        left: 0;
+
+    }
+
+
+    /* FOOD */
+
+    .menu-section {
+
+        padding: 55px 16px 65px;
+
+    }
+
+
+    .section-heading h2 {
+
+        font-size: 40px;
+
+        line-height: 1;
+
+    }
+
+
+    .heading-decoration {
+
+        display: none;
+
+    }
+
+
+    .section-subtitle {
+
+        font-size: 10px;
+
+        line-height: 1.5;
+
+        margin-bottom: 25px;
+
+    }
+
+
+    .food-track {
+
+        gap: 10px;
+
+        scroll-snap-type: x mandatory;
+
+        padding: 3px;
+
+    }
+
+
+    .food-card {
+
+        min-width: 78%;
+
+        height: 270px;
+
+        scroll-snap-align: center;
+
+    }
+
+
+    .food-overlay h3 {
+
+        font-size: 25px;
+
+    }
+
+
+    .slider-arrow {
+
+        width: 35px;
+
+        height: 35px;
+
+        font-size: 13px;
+
+    }
+
+
+    .slider-arrow.left {
+
+        left: -3px;
+
+    }
+
+
+    .slider-arrow.right {
+
+        right: -3px;
+
+    }
+
+
+    .view-menu-btn {
+
+        margin-top: 30px;
+
+        padding: 13px 24px;
+
+        font-size: 10px;
+
+    }
+
+
+    /* CONTACT */
+
+    .contact {
+
+        grid-template-columns: 1fr;
+
+        padding: 40px 20px;
+
+    }
+
+
+    .contact-item {
+
+        border-right: none;
+
+        border-bottom:
+            1px solid
+            rgba(255,176,0,.3);
+
+        padding: 20px 10px 28px;
+
+    }
+
+
+    .contact-item:last-child {
+
+        border-bottom: none;
+
+    }
+
+
+    .contact-icon {
+
+        font-size: 22px;
+
+    }
+
+
+    .contact-item h3 {
+
+        font-size: 24px;
+
+    }
+
+
+    .contact-item a {
+
+        width: 75%;
+
+        font-size: 10px;
+
+    }
+
+
+    /* FOOTER */
+
+    .footer {
+
+        min-height: 250px;
+
+        flex-direction: column;
+
+        justify-content: center;
+
+        gap: 25px;
+
+        padding: 40px 20px;
+
+        text-align: center;
+
+    }
+
+
+    .footer-logo img {
+
+        width: 175px;
+
+    }
+
+
+    .footer-center p {
+
+        font-size: 22px;
+
+    }
+
+
+    .footer-decoration {
+
+        display: none;
+
+    }
+
+
+    .copyright {
+
+        font-size: 9px;
+
+    }
+
+}
+
+
+/* =========================================================
+   VERY SMALL PHONES
+========================================================= */
+
+@media (max-width: 380px) {
+
+    .logo img {
+
+        width: 160px;
+
+    }
+
+
+    .menu-btn {
+
+        font-size: 7px;
+
+        padding: 8px 9px;
+
+    }
+
+
+    .menu-link {
+
+        font-size: 18px;
+
+    }
+
+
+    .hero {
+
+        min-height: 730px;
+
+        padding-top: 140px;
+
+    }
+
+
+    .hero h1 {
+
+        font-size: 66px;
+
+    }
+
+
+    .hero-image {
+
+        width: 135%;
+
+        right: -18%;
+
+    }
+
+
+    .about h2 {
+
+        font-size: 49px;
+
+    }
+
+
+    .food-card {
+
+        min-width: 82%;
+
+    }
+
+}
